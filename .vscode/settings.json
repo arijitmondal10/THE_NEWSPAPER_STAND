@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "SRC/mysql-connector-j-9.x.x.jar",
+        "mysql-connector-j-9.6.0.jar"
+    ]
+}
